@@ -2,7 +2,7 @@ Welcome to the SSDT-Continuous-Deployment-Project-Template-Helpers wiki!
 
 ## Video demo for "Change promote by SET"
 
-[![Change promote by SET](https://img.youtube.com/vi/FcwzqQGip3c/0.jpg)](https://www.youtube.com/watch?v=FcwzqQGip3c)
+[![Change promote by SUBset](https://img.youtube.com/vi/FcwzqQGip3c/0.jpg)](https://www.youtube.com/watch?v=UHFsVQg-Ipw)
 
 ## Video demo for "Change promote by ALL"
 
