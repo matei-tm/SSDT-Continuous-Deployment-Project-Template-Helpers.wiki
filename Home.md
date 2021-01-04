@@ -1,1 +1,4 @@
 Welcome to the SSDT-Continuous-Deployment-Project-Template-Helpers wiki!
+[![Change promote by SET](https://img.youtube.com/vi/FcwzqQGip3c/0.jpg)](https://www.youtube.com/watch?v=FcwzqQGip3c)
+[![Change promote by ALL](https://img.youtube.com/vi/QKabIQLHyJU/0.jpg)](https://www.youtube.com/watch?v=QKabIQLHyJU)
+[![Wrap script as datapatch](https://img.youtube.com/vi/6-MAEW6bdkA/0.jpg)](https://www.youtube.com/watch?v=6-MAEW6bdkA)
